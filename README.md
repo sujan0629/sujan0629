@@ -10,6 +10,4 @@ My work includes production LLM workflow integration, structured outputs and exe
 
 Much of my production work lives in private organization repositories. The portfolio presents selected work within its disclosure boundaries; public prototypes are labeled according to their actual scope.
 
-Open to full-time roles and paid contracts with meaningful engineering ownership.
-
 Contact: [sujanbhatta0629@gmail.com](mailto:sujanbhatta0629@gmail.com)
