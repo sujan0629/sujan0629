@@ -8,7 +8,7 @@ I build React Native apps and the backend and AI work behind them. I own mobile 
 - **Backend:** Node.js, NestJS, Python/FastAPI, PostgreSQL, MongoDB, Redis/BullMQ
 - **Quality and delivery:** Jest, React Native Testing Library, Maestro, GitHub Actions, GitLab CI
 
-Recent results: cut a live app's shipped bundle from 67.1 MB to 11.5 MB, grew its test suite from 164 to 465 tests, and built streaming AI answers on mobile.
+Recent work: streaming AI answers on mobile, home screen widgets and reminders, in-app purchases, and native sign-in verification on the backend.
 
 **Public work**
 
