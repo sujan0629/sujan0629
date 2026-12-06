@@ -1,13 +1,22 @@
 # Sujan Bhatta
 
-**AI Harnesses Architect · AI Product Engineer**
+**React Native Engineer · Ships AI features to production**
 
-I build the execution controls, tool integrations, recovery paths, and human review workflows around AI agents, alongside backend services and web/mobile clients. Based in Kathmandu, Nepal, with experience working remotely with a San Francisco team.
+I build React Native apps and the backend and AI work behind them. I own mobile for 2 live AI apps on the App Store and Google Play for a San Francisco company, working US Pacific hours from Kathmandu, Nepal.
 
-My work includes production LLM workflow integration, structured outputs and execution controls, queued work and recovery paths, and backend ownership with PostgreSQL, pgvector, Prisma, and BullMQ. I also build with TypeScript, Python, React, React Native/Expo, NestJS, and FastAPI.
+- **Mobile:** React Native, Expo (EAS Build and Update, Expo Router), TypeScript, Reanimated, TanStack Query, Zustand, iOS widgets, RevenueCat
+- **Backend:** Node.js, NestJS, Python/FastAPI, PostgreSQL, MongoDB, Redis/BullMQ
+- **Quality and delivery:** Jest, React Native Testing Library, Maestro, GitHub Actions, GitLab CI
 
-[Portfolio and case studies](https://www.sujanbhatta.tech/) · [LLM automation case study](https://www.sujanbhatta.tech/work/llm-phone-automation)
+Recent results: cut a live app's shipped bundle from 67.1 MB to 11.5 MB, grew its test suite from 164 to 465 tests, and built streaming AI answers on mobile.
 
-Much of my production work lives in private organization repositories. The portfolio presents selected work within its disclosure boundaries; public prototypes are labeled according to their actual scope.
+**Public work**
 
-Contact: [sujanbhatta0629@gmail.com](mailto:sujanbhatta0629@gmail.com)
+- [PocketDev](https://github.com/sujan0629/pocket-dev): mobile development environment with real terminal sessions and file sync (Expo, NestJS, Redis/BullMQ)
+- [FaithConnect](https://github.com/sujan0629/faith-connect): faith community app with feeds, short videos, chat and subscriptions (Expo, NestJS, MongoDB)
+- [HomeLink](https://github.com/sujan0629/homelink-IoT): React Native app controlling ESP32 home hardware with live sensor status
+- [Expo NativeWind starter](https://github.com/sujan0629/reactnative-expo-nativewind-template): reusable Expo and TypeScript template
+
+Most of my production work lives in private company repositories. Case studies: [sujanbhatta.tech](https://www.sujanbhatta.tech/)
+
+Open to React Native roles, full-time or contract. [sujanbhatta0629@gmail.com](mailto:sujanbhatta0629@gmail.com)
